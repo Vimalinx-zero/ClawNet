@@ -1,0 +1,14 @@
+# 忽略其他项目和参考
+openclaw/
+awesome-openclaw-skills/
+Vimagram/
+manus/
+lxc_test/
+
+# 临时文件
+*.png
+*.jpg
+*.xml
+
+# dmux
+.dmux/
